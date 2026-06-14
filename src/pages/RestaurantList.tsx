@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { collection, getDocs, deleteDoc, doc } from 'firebase/firestore';
 import { db } from '../config/firebase';
-import { Restaurant } from '../types/restaurant';
+import type { Restaurant } from '../types/restaurant';
 import styles from './RestaurantList.module.css';
 
 interface Props {

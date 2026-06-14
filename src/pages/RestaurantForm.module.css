@@ -39,11 +39,13 @@
 }
 .cancelBtn {
   padding: 10px 20px;
-  border: 1.5px solid #ddd;
+  border: 1.5px solid #999;
   border-radius: 8px;
   background: #fff;
+  color: #333;
   cursor: pointer;
   font-weight: 600;
+  font-size: 14px;
 }
 .submitBtn {
   padding: 10px 24px;
@@ -56,3 +58,67 @@
   font-size: 14px;
 }
 .submitBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.imageSection {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+}
+.imageUpload {
+  cursor: pointer;
+  border: 2px dashed #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+.imageUpload:hover { border-color: #06C167; }
+.imagePreview {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+.imagePlaceholder {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: #aaa;
+  font-weight: 400;
+}
+.progressBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 8px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+.progressFill {
+  height: 100%;
+  background: #06C167;
+  border-radius: 4px;
+  transition: width 0.2s;
+}
+.progressBar span {
+  position: absolute;
+  right: 0;
+  font-size: 11px;
+  color: #666;
+  top: 10px;
+}
+.submitError {
+  background: #FEE;
+  color: #e53935;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  margin-top: 12px;
+}

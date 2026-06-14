@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { RestaurantList } from './pages/RestaurantList';
 import { RestaurantForm } from './pages/RestaurantForm';
-import { Restaurant } from './types/restaurant';
+import { LogsPage } from './pages/LogsPage';
+import type { Restaurant } from './types/restaurant';
 import './App.css';
 
-type View = 'list' | 'form';
+type View = 'list' | 'form' | 'logs';
 
 export default function App() {
   const [view, setView] = useState<View>('list');
@@ -31,9 +32,12 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <div className="logo">🍔 UE BackOffice</div>
-        <nav>
+        <nav style={{ display: 'flex', gap: '8px' }}>
           <button className={view === 'list' ? 'nav-active' : 'nav-btn'} onClick={() => setView('list')}>
             Restaurantes
+          </button>
+          <button className={view === 'logs' ? 'nav-active' : 'nav-btn'} onClick={() => setView('logs')}>
+            Logs
           </button>
         </nav>
       </header>
@@ -49,6 +53,7 @@ export default function App() {
             onCancel={() => setView('list')}
           />
         )}
+        {view === 'logs' && <LogsPage />}
       </main>
     </div>
   );
