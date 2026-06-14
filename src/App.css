@@ -1,0 +1,32 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #F6F6F6; color: #111; }
+
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 0 24px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo { font-size: 18px; font-weight: 800; color: #111; }
+
+.nav-btn, .nav-active {
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+.nav-btn { background: transparent; color: #666; }
+.nav-active { background: #E6F9F0; color: #06C167; }
+
+.main { flex: 1; max-width: 1200px; width: 100%; margin: 0 auto; padding: 24px 16px; }

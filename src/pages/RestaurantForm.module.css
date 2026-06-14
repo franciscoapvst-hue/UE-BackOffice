@@ -1,0 +1,58 @@
+.form {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.form h2 { margin: 0 0 20px; color: #111; }
+.form h3 { margin: 20px 0 12px; color: #333; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; }
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+}
+.grid input, .grid select {
+  padding: 8px 10px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.grid input:focus, .grid select:focus { border-color: #06C167; }
+.checkLabel { flex-direction: row !important; align-items: center; gap: 8px !important; }
+.error { color: #e53935; font-size: 11px; font-weight: 400; }
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+.cancelBtn {
+  padding: 10px 20px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+.submitBtn {
+  padding: 10px 24px;
+  background: #06C167;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 14px;
+}
+.submitBtn:disabled { opacity: 0.6; cursor: not-allowed; }
